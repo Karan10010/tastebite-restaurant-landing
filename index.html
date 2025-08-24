@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TasteBite | Fine Dining Restaurant</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <h1 class="logo">TasteBite</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero with Slider -->
+  <section class="hero">
+    <div class="overlay">
+      <div class="container">
+        <h2>Welcome to TasteBite</h2>
+        <p>Where every bite tells a story</p>
+        <a href="#reservation" class="btn">Book a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+<section id="about" class="section about-section">
+  <div class="container about-container">
+    <div class="about-image">
+      <img src="images/about.jpg" alt="About TasteBite Restaurant">
+    </div>
+    <div class="about-content">
+      <h2>About Us</h2>
+      <h3>Crafting Memorable Dining Experiences Since 2010</h3>
+      <p>
+        At <strong>TasteBite</strong>, we believe dining is more than just food – 
+        it’s an experience of flavors, ambiance, and hospitality.  
+        Our chefs curate exquisite dishes inspired by global cuisines, 
+        paired with a fine selection of wines and desserts.  
+      </p>
+      <p>
+    <strong>TasteBite</strong>, Customers have a near-endless number of restaurant options available to them, and to stand out in a sea of choices, a well-written and fun About page could be the deciding factor in making your restaurant’s story engaging and memorable.  
+      </p>
+      <p>
+        At <strong>TasteBite</strong>, Mentioning your location, menu items, and your cuisine types gives search engines the signals they need to understand your restaurant’s offer and put it in front of hungry people searching for what you serve. Be sure to include your city in your keywords to target local search queries and attract people looking for restaurants in your area.  
+      </p>
+      <p>
+        Whether it's a family gathering, a business dinner, 
+        or a romantic evening, TasteBite is the perfect destination 
+        to celebrate life’s moments.
+      </p>
+      <p>
+       And operators who don’t have one at all are missing out on a huge opportunity to tell their restaurant’s story, connect with new customers, and distinguish themselves from other restaurants in their area.
+
+A well-written restaurant About Us page builds trust, sparks curiosity, and even helps you show up higher in search results.
+      </p>
+      <a href="#menu" class="btn">Explore Our Menu</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Menu -->
+  <section id="menu" class="section dark">
+    <div class="container">
+      <h2>Our Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="images/salmon1.jpg" alt="Grilled Salmon">
+          <h3>Grilled Salmon</h3>
+          <p>Fresh Atlantic salmon with herbs and lemon.</p>
+        </div>
+        <div class="menu-item">
+          <img src="images/burger1.jpg" alt="Classic Burger">
+          <h3>Classic Burger</h3>
+          <p>Juicy beef patty with fresh toppings on brioche.</p>
+        </div>
+        <div class="menu-item">
+          <img src="images/pasta1.jpg" alt="Pasta Alfredo">
+          <h3>Pasta Alfredo</h3>
+          <p>Creamy Alfredo sauce with fettuccine and mushrooms.</p>
+        </div>
+        <div class="menu-item">
+          <img src="images/cake1.jpg" alt="Chocolate Lava Cake">
+          <h3>Chocolate Lava Cake</h3>
+          <p>Warm, gooey chocolate dessert with vanilla ice cream.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="images/gallery11.jpg" alt="Fine Dining" />
+        <img src="images/gallery22.jpg" alt="Dinner Table" />
+        <img src="images/gallery33.jpg" alt="Dish Closeup" />
+        <img src="images/gallery44.jpg" alt="Restaurant Interior" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section dark">
+    <div class="container">
+      <h2>Customer Reviews</h2>
+      <div class="testimonials">
+        <div class="testimonial-card">
+          <p>"Absolutely loved the food and the ambiance!"</p>
+          <h4>– Priya S.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"Best steak I’ve had in years. Highly recommend."</p>
+          <h4>– Rohit M.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"A perfect place for a romantic dinner."</p>
+          <h4>– Anjali T.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section id="reservation" class="section">
+    <div class="container">
+      <h2>Make a Reservation</h2>
+      <form id="reservationForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <input type="date" id="date" required />
+        <input type="time" id="time" required />
+        <input type="number" id="guests" placeholder="No. of Guests" required />
+        <button type="submit">Book Now</button>
+        <p id="res-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+<section id="contact" class="section dark">
+  <div class="container contact-container">
+    
+    <!-- Left: Map -->
+    <div class="contact-map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1161008384!2d72.74109907385307!3d19.082197839563975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63ab979e2fb%3A0x2e85d2c19e97f2ab!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+    <!-- Right: Contact Info -->
+    <div class="contact-info">
+      <h2>Contact Us</h2>
+      <p>📍 123 Food Street, Mumbai</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉️ info@tastebite.com</p>
+
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="contact-status"></p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Back to Top Button -->
+<button id="backToTop">⬆ Back to Top</button>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 TasteBite. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
